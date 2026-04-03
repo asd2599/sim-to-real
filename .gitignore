@@ -26,13 +26,13 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # [Editor/IDE Settings]
-.vscode/*
-!.vscode/extensions.json
+.vscode/
 .idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
+*.slnx
 *.sw?
 
 # [OS Files]
@@ -77,7 +77,5 @@ ExportedObj/
 *.vsconfig
 
 # [ML-Agents / Python]
-MLTest/results/
-MLTest/.venv/
-**/__pycache__/
-*.pyc
+
+MLTest
