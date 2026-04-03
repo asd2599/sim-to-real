@@ -44,7 +44,40 @@ coverage/
 
 # [Misc]
 .cache/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 .eslintcache
+
+# [Unity - MLTest]
+MLTest/[Ll]ibrary/
+MLTest/[Tt]emp/
+MLTest/[Oo]bj/
+MLTest/[Bb]uild/
+MLTest/[Bb]uilds/
+MLTest/[Ll]ogs/
+MLTest/[Mm]emoryCaptures/
+MLTest/[Uu]ser[Ss]ettings/
+
+# [Unity Generated Assets]
+**/*.asset.meta
+**/*.unity.meta
+**/*.prefab.meta
+
+# [Unity Editor]
+ExportedObj/
+.consulo/
+*.csproj
+*.unitypatch
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svntmp
+*.vsconfig
+
+# [ML-Agents / Python]
+MLTest/results/
+MLTest/.venv/
+**/__pycache__/
+*.pyc
